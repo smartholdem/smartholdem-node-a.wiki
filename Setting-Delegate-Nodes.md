@@ -57,7 +57,7 @@ insert your key into line
 
     "force": true,
 
-    "secret": [**"your_secret_passphrase_from_wallet_delegate"**],
+    "secret": ["here_your_secret_passphrase_from_wallet_delegate"],
 ...
 
 
