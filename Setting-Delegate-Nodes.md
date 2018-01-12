@@ -65,10 +65,5 @@ press CTRL+o (save file)
 
 press CTRL+x (exit editor)
 
-`bash update.sh`
-
-or 
-
-`forever start app.js --config config.smartholdem.json --genesis genesisBlock.smartholdem.json`
-
-for log view: `tail -f ./logs/sth.log`
+for start node: `bash update.sh`
+for log view: `bash console.sh`
