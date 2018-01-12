@@ -27,31 +27,31 @@ connect with smartholdem user to server
 
 `createdb sth_smartholdem`
 
-git clone -b master https://github.com/smartholdem/smartholdem-node-a.git
+`git clone -b master https://github.com/smartholdem/smartholdem-node-a.git`
 
-cd smartholdem-node-a
+`cd smartholdem-node-a`
 
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.0/install.sh 2>/dev/null | bash
+`curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.0/install.sh 2>/dev/null | bash`
 
-export NVM_DIR="$HOME/.nvm"
+`export NVM_DIR="$HOME/.nvm"`
 
-[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+`[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"`
 
-nvm install 6.9.5 >>install.log
+`nvm install 6.9.5 >>install.log`
 
-nvm use 6.9.5 >>install.log
+`nvm use 6.9.5 >>install.log`
 
-nvm alias default 6.9.5
+`nvm alias default 6.9.5`
 
-npm install -g npm
+`npm install -g npm`
 
-npm install forever -g
+`npm install forever -g`
 
-npm install grunt-cli -g
+`npm install grunt-cli -g`
 
-npm install
+`npm install`
 
-nano config.smartholdem.json
+`nano config.smartholdem.json`
 
 insert your key into line
 
