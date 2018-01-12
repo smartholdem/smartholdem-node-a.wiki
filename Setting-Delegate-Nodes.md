@@ -65,5 +65,10 @@ press CTRL+o (save file)
 
 press CTRL+x (exit editor)
 
-for start node: `bash update.sh`
-for log view: `bash console.sh`
+update & restart node: `bash update.sh`
+
+log view: `bash console.sh`
+
+stop node: `bash stop.sh` 
+
+start node: `bash run.sh`  
