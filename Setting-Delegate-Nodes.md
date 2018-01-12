@@ -55,10 +55,6 @@ connect with smartholdem user to server
 
 insert your key into line
 
- "forging": {
-
-   "coldstart": 30,
-
     "force": true,
 
     "secret": [**"your_secret_passphrase_from_wallet_delegate"**],
