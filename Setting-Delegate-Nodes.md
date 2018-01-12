@@ -61,10 +61,14 @@ insert your key into line
 ...
 
 
-CTRL+o
+press CTRL+o (save file)
 
-CTRL+x
+press CTRL+x (exit editor)
 
-forever start app.js --config config.smartholdem.json --genesis genesisBlock.smartholdem.json
+`bash update.sh`
 
-for log view: tail -f ./logs/sth.log
+or 
+
+`forever start app.js --config config.smartholdem.json --genesis genesisBlock.smartholdem.json`
+
+for log view: `tail -f ./logs/sth.log`
