@@ -1,0 +1,1 @@
+[Main Site](https://smartholdem.io) | [Community](https://community.smartholdem.io/) | [Telegram](https://t.me/smartholdem)
