@@ -8,7 +8,7 @@
 
 `pm2 startup`
 
-the result of the command is approximately the following: sudo env PATH = $ PATH: /home/smartholdem/.nvm/versions/node/v6.9.5/bin/home/smartholdem/.nvm/versions/node/v6.9.5/lib/node_modules/pm2 / bin / pm2 startup systemd -u smartholdem --hp / home / smartholdem
+the result of the command is approximately the following: _sudo env PATH = $ PATH: /home/smartholdem/.nvm/versions/node/v6.9.5/bin/home/smartholdem/.nvm/versions/node/v6.9.5/lib/node_modules/pm2 / bin / pm2 startup systemd -u smartholdem --hp /home/smartholdem_
 
 execute the generated command and reload
 
